@@ -1,0 +1,1 @@
+# Tensor-Yapisi-odevi
